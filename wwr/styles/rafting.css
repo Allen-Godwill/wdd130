@@ -304,3 +304,117 @@ ul li a {
     font-size: bold;
     margin-bottom: 10px;
 }
+
+/* Trips Page */
+
+.trips-hero {
+    background-color: #264653;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.trips-hero h1 {
+    color: white;
+    font-size: 2.5rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #e9c46a;
+    color: #264653;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.cta-button:hover {
+    background-color: white;
+}
+
+.trip-intro {
+    text-align: center;
+    padding: 30px;
+}
+
+.trip-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.trip-card {
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.trip-card img {
+    width: 70%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.trip-card h2 {
+    color: #055a05;
+}
+
+.trip-table {
+    padding: 30px;
+    text-align: center;
+}
+
+.trip-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.trip-table th,
+.trip-table td {
+    border: 1px solid #264653;
+    padding: 15px;
+}
+
+.trip-table th {
+    background-color: #264653;
+    color: white;
+}
+
+.trip-table tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+.trip-cta {
+    background-color: #055a05;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.trip-cta h2 {
+    color: white;
+}
+
+.trip-cta a {
+    color: #fff;
+}
+
+/* Responsive layout */
+
+@media screen and (max-width: 768px) {
+    .trip-container {
+        grid-template-columns: 1fr;
+    }
+
+    .trip-table {
+        overflow-x: auto;
+    }
+
+    .trip-table table {
+        min-width: 550px;
+    }
+}
